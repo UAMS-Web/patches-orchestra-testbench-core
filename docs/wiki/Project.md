@@ -6,7 +6,7 @@ The package lives in [UAMS-Web/patches-orchestra-testbench-core](https://github.
 
 ## How a patch is retired
 
-Each patch is temporary. It is removed in a minor release once its cause is gone, so every consumer drops it on its next update. For the two parallel manifest patches the cause goes when a suite requires `orchestra/pest-plugin-testbench` (and, for the services patch, the `orchestra/testbench-core` pin is 11.6.2 or later); for the others it is an upstream release that carries an equivalent fix.
+Each patch is temporary. It is removed in a minor release once its cause is gone, so every consumer drops it on its next update. For the parallel manifest patches the cause goes when a suite requires `orchestra/pest-plugin-testbench` (and, for the services patch, the `orchestra/testbench-core` pin is 11.6.2 or later); the package manifest patch is already retired this way; for the others it is an upstream release that carries an equivalent fix.
 
 - [Patches](Patches.md) names the change that added each patch and its retirement ticket where one is open; each patch's description in `composer.json` names a ticket too.
 - The `Watch upstream fixes` workflow checks the upstream issues and pull requests listed in [`.github/upstream-watches/`](https://github.com/UAMS-Web/patches-orchestra-testbench-core/tree/main/.github/upstream-watches) once a day, and comments on the tracking ticket when one moves.
