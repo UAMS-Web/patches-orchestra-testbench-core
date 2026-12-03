@@ -15,11 +15,11 @@ A test fails while booting, or while resolving a real-time facade, with an error
 
 ## A patch fails to apply
 
-`composer install` or `composer update` stops with an error that a patch could not be applied to `orchestra/testbench-core` or `laravel/framework`.
+`composer install` or `composer update` stops with an error that a patch could not be applied to `laravel/framework`.
 
-**Cause:** the installed release is not the one the patch is written against. The `orchestra/testbench-core` patch is written against `v11.6.0`, which the package pins exactly. The `laravel/framework` patch is written against `v13.42.0`, but the package allows `^13.42.0`, so a later release that changes the code the patch touches makes it fail.
+**Cause:** the installed release is not the one the patch is written against. The `laravel/framework` patch is written against `v13.42.0`, but the package allows `^13.42.0`, so a later release that changes the code the patch touches makes it fail.
 
-**Fix:** check which release is installed with `composer show laravel/framework` (or `orchestra/testbench-core`). Until the package is updated for that release, keep the consumer on a release the patch applies to, and [report it](https://github.com/UAMS-Web/patches-orchestra-testbench-core/issues) with the release named. [Verifying the patch set](Verifying-the-patch-set.md) shows how to apply a patch to a given tag by hand.
+**Fix:** check which release is installed with `composer show laravel/framework` . Until the package is updated for that release, keep the consumer on a release the patch applies to, and [report it](https://github.com/UAMS-Web/patches-orchestra-testbench-core/issues) with the release named. [Verifying the patch set](Verifying-the-patch-set.md) shows how to apply a patch to a given tag by hand.
 
 ## The patches are not applied in an application
 
