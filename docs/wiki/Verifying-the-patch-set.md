@@ -1,4 +1,4 @@
-Written against v1.2.0.
+Written against v1.3.0.
 
 Check that every patch still applies to the upstream release it is written against, in order, and that applying it a second time fails. Run this after changing a patch, and before moving an upstream pin.
 
