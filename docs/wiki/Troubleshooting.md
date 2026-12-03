@@ -1,4 +1,4 @@
-Written against v1.2.0.
+Written against v1.3.0.
 
 - [A parallel test run on Windows fails with "Access is denied"](#a-parallel-test-run-on-windows-fails-with-access-is-denied)
 - [A patch fails to apply](#a-patch-fails-to-apply)
