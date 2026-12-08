@@ -1,5 +1,3 @@
-Written against v1.3.0.
-
 The patch set at a glance: the upstream release each patch is written against, the order they apply in, the file each one changes, and the changes and tickets behind them. What each patch fixes and how is in the [README's Patches section](https://github.com/UAMS-Web/patches-orchestra-testbench-core#patches), which is kept beside the patch files so the two change together.
 
 ## Upstream pins

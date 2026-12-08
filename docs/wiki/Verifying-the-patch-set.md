@@ -1,5 +1,3 @@
-Written against v1.3.0.
-
 Check that every patch still applies to the upstream release it is written against, in order, and that applying it a second time fails. Run this after changing a patch, and before moving an upstream pin.
 
 1. **Clone the upstream release into an empty scratch directory.**

@@ -1,5 +1,3 @@
-Written against v1.3.0.
-
 How a change to this package is numbered. Consumers require it with a caret constraint (`^1.0`), so a patch or minor release reaches them on their next `composer update` and a major release does not.
 
 | Change | Release |
