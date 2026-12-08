@@ -1,5 +1,3 @@
-Written against v1.3.0.
-
 - [A parallel test run on Windows fails with "Access is denied"](#a-parallel-test-run-on-windows-fails-with-access-is-denied)
 - [A patch fails to apply](#a-patch-fails-to-apply)
 - [The patches are not applied in an application](#the-patches-are-not-applied-in-an-application)
